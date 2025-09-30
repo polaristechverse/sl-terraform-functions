@@ -13,3 +13,6 @@ output "PublicSubnets_2" {
 output "PublicSubnets_3" {
   value = aws_subnet.DemoProdPublicSubnets.2.id
 }
+output "Public_Ip" {
+  value = aws_instance.DemoProdPublicInstance.*.public_ip
+}

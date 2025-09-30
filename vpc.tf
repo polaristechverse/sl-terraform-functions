@@ -3,6 +3,7 @@ resource "aws_vpc" "ProdDemoVpc" {
   enable_dns_hostnames = true
   tags = {
     "Name" = var.vpc_name
+    "Env"  = var.env
   }
 }
 

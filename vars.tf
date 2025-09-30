@@ -4,3 +4,7 @@ variable "vpc_name" {}
 variable "Public_Subnet_Cidr" {}
 variable "Private_Subnet_Cidr" {}
 variable "az" {}
+variable "env" {}
+variable "ami" {}
+variable "instance_type" {}
+variable "key" {}

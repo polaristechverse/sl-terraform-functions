@@ -4,3 +4,7 @@ vpc_name            = "Demo-Prod-Vpc"
 Public_Subnet_Cidr  = ["172.20.1.0/24", "172.20.2.0/24", "172.20.3.0/24"]
 Private_Subnet_Cidr = ["172.20.10.0/24", "172.20.20.0/24", "172.20.30.0/24"]
 az                  = ["us-east-2a", "us-east-2b", "us-east-2c"]
+env                 = "Dev"
+ami                 = "ami-0d9a665f802ae6227"
+instance_type       = "t2.micro"
+key                 = "Default_Key"
